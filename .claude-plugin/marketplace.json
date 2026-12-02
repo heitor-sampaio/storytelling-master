@@ -1,0 +1,21 @@
+{
+  "name": "storytelling-master",
+  "owner": {
+    "name": "Heitor Sampaio",
+    "url": "https://github.com/heitor-sampaio"
+  },
+  "metadata": {
+    "description": "Skills de storytelling para roteiros e narrativas de alta retenção.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "storytelling-master",
+      "source": "./plugins/storytelling-master",
+      "description": "Cria ou revisa roteiros de vídeo, ads/VSL, e-mails, posts, pitches e palestras com storytelling de alta retenção.",
+      "version": "1.1.0",
+      "category": "content",
+      "keywords": ["storytelling", "roteiro", "copywriting", "youtube", "short-form", "storybrand"]
+    }
+  ]
+}

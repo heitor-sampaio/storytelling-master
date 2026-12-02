@@ -1,0 +1,12 @@
+{
+  "name": "storytelling-master",
+  "version": "1.1.0",
+  "description": "Cria ou revisa roteiros de vídeo, ads/VSL, e-mails, posts, pitches e palestras com storytelling de alta retenção: loop de dopamina, mas/por isso, transformação, StoryBrand, embalagem, ritmo e tom.",
+  "author": {
+    "name": "Heitor Sampaio",
+    "url": "https://github.com/heitor-sampaio"
+  },
+  "homepage": "https://github.com/heitor-sampaio/storytelling-master",
+  "repository": "https://github.com/heitor-sampaio/storytelling-master",
+  "keywords": ["storytelling", "roteiro", "copywriting", "youtube", "short-form", "storybrand"]
+}
