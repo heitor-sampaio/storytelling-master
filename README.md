@@ -25,7 +25,7 @@ Alternativa manual: copie a pasta `plugins/storytelling-master/skills/storytelli
 
 ### Claude (app e site)
 
-1. Baixe o `storytelling-master-x.y.z.zip` na página de [Releases](https://github.com/heitor-sampaio/storytelling-master/releases).
+1. Baixe o ZIP da versão atual: [storytelling-master-1.1.0.zip](https://github.com/heitor-sampaio/storytelling-master/raw/main/dist/storytelling-master-1.1.0.zip). As versões anteriores ficam na pasta [`dist/`](https://github.com/heitor-sampaio/storytelling-master/tree/main/dist).
 2. No Claude, vá em **Customize > Skills > "+" > Upload a skill** e envie o ZIP sem descompactar.
 
 ## Como usar
@@ -52,6 +52,7 @@ plugins/storytelling-master/
         ├── transformacao.md      # Dicks, Storr, Cron
         ├── cenas-mckee.md        # cada cena vira um valor
         └── palco.md              # Gallo, Duarte, Stanton (pitch e palestra)
+dist/                             # ZIPs prontos para upload no app Claude
 ```
 
 ## Fontes
